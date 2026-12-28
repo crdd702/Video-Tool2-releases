@@ -1,8 +1,8 @@
 {
   "product": "VideoTool",
   "channel": "stable",
-  "version": "2.0.1",
-  "sha256": "be18676a2abdc387164a56f30ab5c720656c443304816cf4e833fd650fd365a9",
-  "signature": "59bc607e554c04718f8c9f4c55c7391d29b614affb59507b53ce8c0ef821e8fed86f8861268e88b0e082be5d9240fd7721b95096c0e007687216db381ee09562",
-  "url": "https://github.com/crdd702/Video-Tool2-releases/releases/download/v2.0.1/VideoTool2.exe"
+  "version": "2.0.2",
+  "sha256": "919e308828a5e706291172bc189bee9d5a498eca41b00d311c20748ca7cdbec1",
+  "signature": "1f4b90dba68d28dbca9e4f8b4898c05700c983f30cfbe1a24c98135f66b255450c0c08bf20ea9383076cc9c9046cb1eb73dadfd27a611123422a534bd5edddc9",
+  "url": "https://github.com/crdd702/Video-Tool2-releases/releases/download/v2.0.2/VideoTool2.exe"
 }
