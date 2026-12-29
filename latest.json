@@ -1,9 +1,9 @@
 {
   "product": "VideoTool",
   "channel": "stable",
-  "version": "2.0.2",
-  "size": 24000512,
-  "sha256": "7eaf9d05e6cb67d1a4003359e5bcbf1779806340b4c62acc2d0db6ca25950c4e",
-  "signature": "37a2f2c12904870cc9f2ea05150eb505206377e96528facbebc545b7af1487c8ec04610b606808865408b8b35aedd9ba132bda28e93b39011bd3265e0d91474c",
-  "url": "https://github.com/crdd702/Video-Tool2-releases/releases/download/v2.0.2/VideoTool2_0_2.exe"
+  "version": "2.0.3",
+  "size": 24114176,
+  "sha256": "e25ee1b712b6962409208e35469655ce1b02b35a8b01692810990463e477828f",
+  "signature": "dd50ce6673bd96d5cc5461f1d43fe94563dc2ff5e240434f1b88768b68bac1b4c06fb34b97d198e6e86d77fe056d73ab6e4434011e77f8accb5ea5f8a91f9549",
+  "url": "https://github.com/crdd702/Video-Tool2-releases/releases/download/v2.0.3/VideoTool2_0_3.exe"
 }
