@@ -9,7 +9,7 @@
 在文件所在目录打开 PowerShell，执行下列命令，将示例文件名换为实际下载的文件名。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\VideoTool2_0_2.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\VideoTool2_0_4.exe'
 ```
 
 将输出的 Hash 与同一版本发布页的 SHA-256 逐位对照，大小写不影响结果。如果不一致，请勿运行该文件。

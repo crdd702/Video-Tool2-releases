@@ -2,7 +2,7 @@
 
 Windows 10 / 11 · 64 位 · 本地批量视频处理
 
-**[下载最新版 2.0.3](https://github.com/crdd702/Video-Tool2-releases/releases/download/v2.0.3/VideoTool2_0_3.exe)**　·　[查看所有版本](https://github.com/crdd702/Video-Tool2-releases/releases)　·　[快速上手](https://github.com/crdd702/Video-Tool2-releases/blob/main/docs/quick-start.md)
+**[下载最新版 2.0.4](https://github.com/crdd702/Video-Tool2-releases/releases/download/v2.0.4/VideoTool2_0_4.exe)**　·　[查看所有版本](https://github.com/crdd702/Video-Tool2-releases/releases)　·　[快速上手](https://github.com/crdd702/Video-Tool2-releases/blob/main/docs/quick-start.md)
 
 下载 EXE 后双击运行。已有用户可在「设置 → 检查更新」升级。剪辑、拼接、压缩和截图无需安装语音模型或 CUDA。
 
